@@ -1,100 +1,40 @@
 {
  "version": 1,
- "generatedAt": "2026-11-30T06:13:43.091Z",
- "validUntil": "2026-12-05",
+ "generatedAt": "2026-12-07T06:12:21.547Z",
+ "validUntil": "2026-12-12",
  "stores": [
   "Billa"
  ],
  "offers": [
   {
    "store": "Billa",
-   "name": "Bananenschnitte",
-   "key": "bananen",
+   "name": "Yopro Proteindrink Himbeere-Erdbeere",
+   "key": "beeren",
    "unit": "g",
-   "packSize": 500,
-   "regularPrice": 9.99,
-   "offerPrice": 8.99,
-   "source": "https://shop.billa.at/produkte/bananenschnitte-00782542"
+   "packSize": 270,
+   "regularPrice": 1.89,
+   "offerPrice": 0.94,
+   "source": "https://shop.billa.at/produkte/yopro-proteindrink-himbeereerdbeere-00775410"
   },
   {
    "store": "Billa",
-   "name": "Iglo Broccoli",
-   "key": "brokkoli",
+   "name": "BILLA Genusswelt Kapernbeeren",
+   "key": "beeren",
    "unit": "g",
-   "packSize": 600,
-   "regularPrice": 4.75,
-   "offerPrice": 3.16,
-   "source": "https://shop.billa.at/produkte/iglo-broccoli-00721548"
+   "packSize": 350,
+   "regularPrice": 2.79,
+   "offerPrice": 1.99,
+   "source": "https://shop.billa.at/produkte/billa-genusswelt-kapernbeeren-00700337"
   },
   {
    "store": "Billa",
-   "name": "Ölz Weißbrot",
-   "key": "brot",
-   "unit": "g",
-   "packSize": 375,
-   "regularPrice": 3.04,
-   "offerPrice": 2.59,
-   "source": "https://shop.billa.at/produkte/oelz-weissbrot-00627777"
-  },
-  {
-   "store": "Billa",
-   "name": "Stephansdom Brot",
-   "key": "brot",
-   "unit": "g",
-   "packSize": 500,
-   "regularPrice": 3.23,
-   "offerPrice": 2.99,
-   "source": "https://shop.billa.at/produkte/stephansdom-brot-00266524"
-  },
-  {
-   "store": "Billa",
-   "name": "Ölz Vollkorn Soft Sandwich",
+   "name": "Ölz Super Soft Sandwich",
    "key": "brot",
    "unit": "g",
    "packSize": 750,
-   "regularPrice": 3.99,
-   "offerPrice": 3.49,
-   "source": "https://shop.billa.at/produkte/oelz-vollkorn-soft-sandwich-00533251"
-  },
-  {
-   "store": "Billa",
-   "name": "Schlögl Eier aus Bodenhaltung",
-   "key": "eier",
-   "unit": "stk",
-   "packSize": 10,
-   "regularPrice": 4.47,
-   "offerPrice": 3.99,
-   "source": "https://shop.billa.at/produkte/schloegl-eier-aus-bodenhaltung-00968705"
-  },
-  {
-   "store": "Billa",
-   "name": "Schärdinger Greek Style Mango & Maracuja Joghurt",
-   "key": "joghurt",
-   "unit": "g",
-   "packSize": 175,
-   "regularPrice": 1.23,
-   "offerPrice": 0.82,
-   "source": "https://shop.billa.at/produkte/schaerdinger-greek-style-mango-und-maracuja-joghurt-00735046"
-  },
-  {
-   "store": "Billa",
-   "name": "Schärdinger Greek Style Vanilla & Blueberry Joghurt",
-   "key": "joghurt",
-   "unit": "g",
-   "packSize": 175,
-   "regularPrice": 1.23,
-   "offerPrice": 0.82,
-   "source": "https://shop.billa.at/produkte/schaerdinger-greek-style-vanilla-und-blueberry-joghurt-00735047"
-  },
-  {
-   "store": "Billa",
-   "name": "Schärdinger Greek Style Joghurt Karamell Cheesecake",
-   "key": "joghurt",
-   "unit": "g",
-   "packSize": 175,
-   "regularPrice": 1.23,
-   "offerPrice": 0.82,
-   "source": "https://shop.billa.at/produkte/schaerdinger-greek-style-joghurt-karamell-cheesecake-00888347"
+   "regularPrice": 3.69,
+   "offerPrice": 2.99,
+   "source": "https://shop.billa.at/produkte/oelz-super-soft-sandwich-00403275"
   },
   {
    "store": "Billa",
@@ -108,133 +48,53 @@
   },
   {
    "store": "Billa",
-   "name": "Ja! Natürlich Weizenmehl Glatt",
+   "name": "Sinnack Unsere Besten mit Roggenmehl",
+   "key": "mehl",
+   "unit": "g",
+   "packSize": 360,
+   "regularPrice": 1.7,
+   "offerPrice": 1.49,
+   "source": "https://shop.billa.at/produkte/sinnack-unsere-besten-mit-roggenmehl-00660710"
+  },
+  {
+   "store": "Billa",
+   "name": "Fini's Feinstes Weizenmehl Universal",
    "key": "mehl",
    "unit": "g",
    "packSize": 1000,
-   "regularPrice": 0.99,
-   "offerPrice": 0.85,
-   "source": "https://shop.billa.at/produkte/ja-natuerlich-weizenmehl-glatt-00643067"
+   "regularPrice": 1.89,
+   "offerPrice": 1.51,
+   "source": "https://shop.billa.at/produkte/finis-feinstes-weizenmehl-universal-0022230"
   },
   {
    "store": "Billa",
-   "name": "Ja! Natürlich Weizenmehl Universal",
+   "name": "Fini's Feinstes Weizenmehl Glatt",
    "key": "mehl",
    "unit": "g",
    "packSize": 1000,
-   "regularPrice": 0.99,
-   "offerPrice": 0.85,
-   "source": "https://shop.billa.at/produkte/ja-natuerlich-weizenmehl-universal-00643074"
+   "regularPrice": 1.89,
+   "offerPrice": 1.51,
+   "source": "https://shop.billa.at/produkte/finis-feinstes-weizenmehl-glatt-0022228"
   },
   {
    "store": "Billa",
-   "name": "Ja! Natürlich Weizenvollkornmehl",
+   "name": "Fini's Feinstes Weizenmehl Griffig",
    "key": "mehl",
    "unit": "g",
    "packSize": 1000,
-   "regularPrice": 0.99,
-   "offerPrice": 0.85,
-   "source": "https://shop.billa.at/produkte/ja-natuerlich-weizenvollkornmehl-00643069"
+   "regularPrice": 1.89,
+   "offerPrice": 1.51,
+   "source": "https://shop.billa.at/produkte/finis-feinstes-weizenmehl-griffig-0022229"
   },
   {
    "store": "Billa",
-   "name": "Ja!Natürlich Bio Weizenmehl Griffig",
-   "key": "mehl",
-   "unit": "g",
-   "packSize": 1000,
-   "regularPrice": 0.99,
-   "offerPrice": 0.85,
-   "source": "https://shop.billa.at/produkte/janatuerlich-bio-weizenmehl-griffig-00902894"
-  },
-  {
-   "store": "Billa",
-   "name": "Wolf Dinkel Hörnchen",
-   "key": "nudeln",
-   "unit": "g",
-   "packSize": 500,
-   "regularPrice": 1.99,
-   "offerPrice": 1.42,
-   "source": "https://shop.billa.at/produkte/wolf-dinkel-hoernchen-00309475"
-  },
-  {
-   "store": "Billa",
-   "name": "Danone Dany Sahne Schoko",
-   "key": "obers",
-   "unit": "ml",
-   "packSize": 190,
-   "regularPrice": 0.99,
-   "offerPrice": 0.66,
-   "source": "https://shop.billa.at/produkte/danone-dany-sahne-schoko-00387480"
-  },
-  {
-   "store": "Billa",
-   "name": "Danone Dany Sahne Vanille",
-   "key": "obers",
-   "unit": "ml",
-   "packSize": 190,
-   "regularPrice": 0.99,
-   "offerPrice": 0.66,
-   "source": "https://shop.billa.at/produkte/danone-dany-sahne-vanille-00387269"
-  },
-  {
-   "store": "Billa",
-   "name": "Ben's Original Express Basmati",
-   "key": "reis",
-   "unit": "g",
-   "packSize": 220,
-   "regularPrice": 2.69,
-   "offerPrice": 2.39,
-   "source": "https://shop.billa.at/produkte/bens-original-express-basmati-00721837"
-  },
-  {
-   "store": "Billa",
-   "name": "Ben's Original Express Reis Langkorn",
-   "key": "reis",
-   "unit": "g",
-   "packSize": 220,
-   "regularPrice": 2.69,
-   "offerPrice": 2.39,
-   "source": "https://shop.billa.at/produkte/bens-original-express-reis-langkorn-00721830"
-  },
-  {
-   "store": "Billa",
-   "name": "Ben's Original Express Sticky Bowl Reis",
-   "key": "reis",
-   "unit": "g",
-   "packSize": 220,
-   "regularPrice": 2.69,
-   "offerPrice": 2.39,
-   "source": "https://shop.billa.at/produkte/bens-original-express-sticky-bowl-reis-00756128"
-  },
-  {
-   "store": "Billa",
-   "name": "Ben's Original Express Jasmin Reis",
-   "key": "reis",
-   "unit": "g",
-   "packSize": 220,
-   "regularPrice": 2.69,
-   "offerPrice": 2.39,
-   "source": "https://shop.billa.at/produkte/bens-original-express-jasmin-reis-00757500"
-  },
-  {
-   "store": "Billa",
-   "name": "Manner Haushaltsschokolade",
+   "name": "BILLA Schokotropfen Zartbitter",
    "key": "schokolade",
    "unit": "g",
-   "packSize": 200,
-   "regularPrice": 3.99,
-   "offerPrice": 2.99,
-   "source": "https://shop.billa.at/produkte/manner-haushaltsschokolade-00863440"
-  },
-  {
-   "store": "Billa",
-   "name": "Iglo Blattspinat Zwutschgerl",
-   "key": "spinat",
-   "unit": "g",
-   "packSize": 650,
-   "regularPrice": 4.75,
-   "offerPrice": 3.16,
-   "source": "https://shop.billa.at/produkte/iglo-blattspinat-zwutschgerl-00721036"
+   "packSize": 100,
+   "regularPrice": 1.99,
+   "offerPrice": 1.32,
+   "source": "https://shop.billa.at/produkte/billa-schokotropfen-zartbitter-00584745"
   }
  ]
 }
