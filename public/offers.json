@@ -1,21 +1,11 @@
 {
  "version": 1,
- "generatedAt": "2026-12-07T06:12:21.547Z",
- "validUntil": "2026-12-12",
+ "generatedAt": "2026-12-14T22:15:41.182Z",
+ "validUntil": "2026-12-19",
  "stores": [
   "Billa"
  ],
  "offers": [
-  {
-   "store": "Billa",
-   "name": "Yopro Proteindrink Himbeere-Erdbeere",
-   "key": "beeren",
-   "unit": "g",
-   "packSize": 270,
-   "regularPrice": 1.89,
-   "offerPrice": 0.94,
-   "source": "https://shop.billa.at/produkte/yopro-proteindrink-himbeereerdbeere-00775410"
-  },
   {
    "store": "Billa",
    "name": "BILLA Genusswelt Kapernbeeren",
@@ -25,6 +15,16 @@
    "regularPrice": 2.79,
    "offerPrice": 1.99,
    "source": "https://shop.billa.at/produkte/billa-genusswelt-kapernbeeren-00700337"
+  },
+  {
+   "store": "Billa",
+   "name": "Baguette",
+   "key": "brot",
+   "unit": "g",
+   "packSize": 400,
+   "regularPrice": 1.49,
+   "offerPrice": 0.99,
+   "source": "https://shop.billa.at/produkte/baguette-00879675"
   },
   {
    "store": "Billa",
@@ -95,6 +95,16 @@
    "regularPrice": 1.99,
    "offerPrice": 1.32,
    "source": "https://shop.billa.at/produkte/billa-schokotropfen-zartbitter-00584745"
+  },
+  {
+   "store": "Billa",
+   "name": "Topfenobersschnitte",
+   "key": "topfen",
+   "unit": "g",
+   "packSize": 500,
+   "regularPrice": 9.99,
+   "offerPrice": 8.99,
+   "source": "https://shop.billa.at/produkte/topfenobersschnitte-00717035"
   }
  ]
 }
